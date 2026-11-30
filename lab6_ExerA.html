@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rock, Paper, Scissors</title>
+  <!-- Link external CSS stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header section with title and brief instructions -->
+  <header>
+    <h1>Rock, Paper, Scissors</h1>
+    <p>Enter your name, click Start Game, then choose Rock, Paper, or Scissors.</p>
+  </header>
+
+  <!-- Player setup section -->
+  <section id="player-section">
+    <label for="playerName">Your name:</label>
+    <input type="text" id="playerName" placeholder="Enter your name">
+    <button type="button" onclick="startGame()">Start Game</button>
+    <p id="welcomeMsg"></p>
+  </section>
+
+  <!-- Main game controls and choice images -->
+  <section id="game-section">
+    <div class="choice-buttons">
+      <button type="button" onclick="playRound('rock')">Rock</button>
+      <button type="button" onclick="playRound('paper')">Paper</button>
+      <button type="button" onclick="playRound('scissors')">Scissors</button>
+    </div>
+
+    <div class="arena">
+      <div class="player-box">
+        <p><strong>You</strong></p>
+        <img id="playerImg" src="rock.jpg" alt="Your choice">
+      </div>
+      <div class="vs-label">VS</div>
+      <div class="computer-box">
+        <p><strong>Computer</strong></p>
+        <img id="computerImg" src="rock.jpg" alt="Computer choice">
+      </div>
+    </div>
+  </section>
+
+  <!-- Round result and scoreboard section -->
+  <section id="result-section">
+    <p id="result"></p>
+    <p>
+      Wins: <span id="wins">0</span>
+      Losses: <span id="losses">0</span>
+      Draws: <span id="draws">0</span>
+    </p>
+  </section>
+
+  <!-- Match history table and summary/reset controls -->
+  <section id="history-section">
+    <h2>History</h2>
+    <table id="history">
+      <thead>
+        <tr>
+          <th>Round</th>
+          <th>You</th>
+          <th>Computer</th>
+          <th>Result</th>
+        </tr>
+      </thead>
+      <tbody id="historyBody"></tbody>
+    </table>
+
+    <p id="summary"></p>
+
+    <div class="action-buttons">
+      <button type="button" onclick="showSummary()">Show Summary</button>
+      <button type="button" onclick="resetGame()">Reset</button>
+    </div>
+  </section>
+
+  <!-- Footer with start timestamp and copyright -->
+  <footer>
+    <p id="startTime"></p>
+    <p>&copy; 2026 Computer Science Club</p>
+  </footer>
+
+  <!-- Link external JavaScript file before closing body tag -->
+  <script src="game.js"></script>
+</body>
+</html>
