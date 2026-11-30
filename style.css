@@ -1,117 +1,84 @@
-/* Base page styling */
+/* Page layout and typography */
 body {
   font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 20px;
-  background-color: #f4f6f8;
+  margin: 24px;
+  background-color: #f7f9fb;
   color: #222;
 }
 
-/* Header banner styling */
-header {
-  background-color: #1b4f72;
-  color: #ffffff;
-  padding: 18px 24px;
-  border-radius: 6px;
-  margin-bottom: 16px;
+h2 {
+  color: #1b4f72;
 }
 
-header h1 {
-  margin: 0 0 6px 0;
-}
-
-header p {
-  margin: 0;
-}
-
-/* Section cards */
-section {
+/* Form spacing and input styling */
+form {
   background-color: #ffffff;
-  padding: 16px 20px;
+  padding: 18px;
+  border: 1px solid #d0d7de;
   border-radius: 6px;
+  max-width: 420px;
   margin-bottom: 16px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 
-/* Input field styling */
+label {
+  display: inline-block;
+  width: 110px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
 input[type="text"] {
-  padding: 8px 10px;
-  font-size: 14px;
+  padding: 6px 8px;
   border: 1px solid #bbb;
   border-radius: 4px;
-  margin-right: 8px;
+  margin-bottom: 10px;
 }
 
-/* Button styling with hover effect */
+/* Button styling and hover state */
 button {
   padding: 8px 14px;
-  font-size: 14px;
-  background-color: #2471a3;
+  background-color: #1f618d;
   color: #ffffff;
   border: none;
   border-radius: 4px;
   cursor: pointer;
-  margin-right: 6px;
+  margin-right: 8px;
+  margin-top: 6px;
 }
 
 button:hover {
-  background-color: #1a5276;
+  background-color: #154360;
 }
 
-/* Choice display layout and fixed image size */
-.arena {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 32px;
-  margin-top: 16px;
-  text-align: center;
-}
-
-.arena img {
-  width: 120px;
-  height: 120px;
-  object-fit: contain;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 6px;
-  background-color: #fafafa;
-}
-
-.vs-label {
-  font-weight: bold;
-  font-size: 18px;
-  color: #555;
-}
-
-/* Result message styling */
+/* Result and timestamp text */
 #result {
   font-size: 18px;
   font-weight: bold;
+  margin-bottom: 4px;
 }
 
-/* History table styling */
+#checkedTime {
+  font-size: 13px;
+  color: #555;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+/* Grade table styling */
 table {
-  width: 100%;
   border-collapse: collapse;
-  margin-bottom: 14px;
+  margin-top: 14px;
+  min-width: 240px;
+  background-color: #ffffff;
 }
 
 th, td {
-  border: 1px solid #d0d7de;
-  padding: 10px;
+  border: 1px solid #cfd8dc;
+  padding: 10px 14px;
   text-align: left;
 }
 
 th {
   background-color: #1b4f72;
   color: #ffffff;
-}
-
-/* Footer styling */
-footer {
-  text-align: center;
-  color: #555;
-  font-size: 14px;
-  margin-top: 12px;
 }
