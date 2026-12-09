@@ -1,61 +1,127 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dynamic Quiz Application</title>
+    <title>Lab Exercise 7 - Personal Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Dynamic Quiz Application</h1>
-        <p>Test your knowledge and challenge yourself!</p>
-    </header>
+    <nav class="side-nav" aria-label="Section Navigation">
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#skills">Skills</a>
+        <a href="#faq">FAQ</a>
+        <a href="#portal">Login</a>
+    </nav>
 
-    <main>
-        <section class="quiz-container">
+    <main class="main-content">
 
-            <div id="start-screen">
-                <h2>Welcome to the Quiz!</h2>
-                <p>Answer the questions before the timer runs out.</p>
-                <button id="start-btn">Start Quiz</button>
-            </div>
-
-            <div id="quiz-screen" hidden>
-
-                <div class="quiz-info">
-                    <p id="question-number">Question 1</p>
-                    <p id="timer">Time: 15s</p>
+        <section id="home" class="hero-section">
+            <div class="image-container">
+                <img src="hero-bg.jpeg" alt="Workspace Banner">
+                <div class="overlay-text">
+                    <h1>Welcome to My Creative Portfolio</h1>
+                    <p>Building clean, responsive, and interactive web experiences.</p>
                 </div>
-
-                <h2 id="question">Question will appear here</h2>
-
-                <div id="answer-buttons" class="answer-buttons">
-                </div>
-
-                <p id="feedback" aria-live="polite"></p>
-
-                <button id="next-btn" hidden>Next Question</button>
-
             </div>
-
-            <div id="result-screen" hidden>
-                <h2>Quiz Completed!</h2>
-                <p id="final-score"></p>
-                <button id="restart-btn">Restart Quiz</button>
-            </div>
-
         </section>
+
+        <section id="profile" class="page-section">
+            <h2 class="section-title">About Me</h2>
+            <div class="profile-card">
+                <div class="card-header">
+                    <h3>Developer Profile</h3>
+                </div>
+                <img src="profile.jpeg" alt="Profile Picture" class="profile-image">
+                <h4 class="profile-name">Nur Ain Marini</h4>
+                <p class="profile-title">Mobile Computing</p>
+                <p class="profile-education">Universiti Malaysia Terengganu (UMT)</p>
+                
+                <div class="social-links">
+                    <a href="#profile" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+                    <a href="#profile" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#profile" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#profile" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                
+                <a href="#portal" class="contact-btn">Contact Me</a>
+            </div>
+        </section>
+
+        <section id="gallery" class="page-section">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="slide1.jpeg" alt="Web Application Design">
+                    <div class="slide-caption">Project 1: Responsive Web Interface</div>
+                </div>
+                <div class="slide fade">
+                    <img src="slide2.jpeg" alt="Clean Code Architecture">
+                    <div class="slide-caption">Project 2: Interactive JavaScript Modules</div>
+                </div>
+                <div class="slide fade">
+                    <img src="hero-bg.jpeg" alt="Database and Analytics">
+                    <div class="slide-caption">Project 3: Full-Stack Ordering System</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="page-section">
+            <h2 class="section-title">Lab & Skill Completion Tracker</h2>
+            <div class="progress-wrapper">
+                <p>Click the button below to simulate module completion progress:</p>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar">0%</div>
+                </div>
+                <div class="progress-controls">
+                    <button id="increase-progress" class="btn-primary">Increase Progress (+10%)</button>
+                    <button id="reset-progress" class="btn-secondary">Reset</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="page-section">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <button class="collapsible">What technologies were used to build this homepage?</button>
+                <div class="content">
+                    <p>This page is built using semantic HTML5, external CSS3 (Flexbox, responsive media queries, and smooth scrolling), and vanilla JavaScript for DOM manipulation.</p>
+                </div>
+
+                <button class="collapsible">How does the automatic slideshow work?</button>
+                <div class="content">
+                    <p>JavaScript cycles through each slide element every 3 seconds using <code>setTimeout()</code> while applying a smooth CSS opacity fade animation.</p>
+                </div>
+
+                <button class="collapsible">Are the forms and navigation responsive on mobile screens?</button>
+                <div class="content">
+                    <p>Yes! Media queries adapt the side navigation into a compact top bar on smaller screens and adjust container widths automatically.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portal" class="form-image-section">
+            <img src="login-bg.jpeg" alt="Scenic Background">
+            <div class="form-container">
+                <h2>Client & Member Login</h2>
+                <form id="login-form" action="#" method="post">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Email" required>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter Password" required>
+
+                    <button type="submit">Login</button>
+                </form>
+            </div>
+        </section>
+
     </main>
 
-    <footer>
-        <p>&copy; 2026 Dynamic Quiz Application</p>
-    </footer>
-
     <script src="script.js"></script>
-
 </body>
 </html>
