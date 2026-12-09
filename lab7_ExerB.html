@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <!-- Fixed left side navigation bar -->
+    <nav class="sidenav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main page container offset from fixed side navigation -->
+    <div class="page-wrapper">
+        <!-- Banner with centered semi-transparent overlay -->
+        <header class="banner">
+            <img src="banner-fitness.jpeg" alt="KampusFit members training together">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Stronger bodies, sharper focus, one campus community.</p>
+            </div>
+        </header>
+
+        <!-- About section -->
+        <section id="about" class="section">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is a student fitness and wellness club open to all fitness levels.
+                We host weekly strength circuits, outdoor runs, mobility sessions, and beginner-friendly
+                conditioning workouts designed around student schedules.
+            </p>
+        </section>
+
+        <!-- Coach profile card section -->
+        <section id="coach" class="section">
+            <h2>Meet Your Coach</h2>
+            <div class="profile-card">
+                <img src="coach-avatar.jpg" alt="Coach Daniel Hakim" class="profile-img">
+                <h3>Daniel Hakim</h3>
+                <p class="role">Head Strength &amp; Conditioning Coach</p>
+                <p class="bio">
+                    Certified fitness instructor with six years of experience coaching university
+                    athletes and beginners in safe strength training, endurance, and injury prevention.
+                </p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+                <button type="button" id="contact-coach-btn" class="contact-btn">Contact</button>
+                <p id="contact-info" class="contact-info" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- Join section with form completion progress bar over background image -->
+        <section id="join" class="section">
+            <h2>Join KampusFit</h2>
+            <div class="form-background">
+                <div class="form-card">
+                    <!-- Dynamic completion progress bar above the form -->
+                    <div class="progress-wrapper">
+                        <div class="progress-header">
+                            <span>Form Completion</span>
+                            <span id="progress-percent">0%</span>
+                        </div>
+                        <div class="progress-track">
+                            <div id="form-progress-bar" class="progress-fill"></div>
+                        </div>
+                        <p id="ready-message" class="ready-message" aria-live="polite"></p>
+                    </div>
+
+                    <!-- Membership sign-up form -->
+                    <form id="membership-form" novalidate>
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" name="fullName" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="01X-XXXXXXX" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="activity">Preferred Activity</label>
+                            <select id="activity" name="activity" required>
+                                <option value="">-- Select an activity --</option>
+                                <option value="Strength & Conditioning">Strength &amp; Conditioning</option>
+                                <option value="HIIT & Cardio">HIIT &amp; Cardio</option>
+                                <option value="Running Club">Running Club</option>
+                                <option value="Yoga & Mobility">Yoga &amp; Mobility</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit Membership</button>
+                        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
